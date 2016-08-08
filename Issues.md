@@ -1,0 +1,1 @@
+* For splitting continuous attributes, first order the attribute's values, then identify objects with different classes. Between the value for those two objects there is a higher probability of splitting than mid same-class objects.
