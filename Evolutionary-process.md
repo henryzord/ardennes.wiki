@@ -1,0 +1,1 @@
+The evolutionary process is generally monotonic when using univariate distributions. However, multivariate and bivariate distributions allow a diversity of individuals to co-exist, hence the median across generations is likely to vary. 
